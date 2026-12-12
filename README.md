@@ -45,6 +45,8 @@ sözleşme ve 5 iş günü bildirim (m.9, 7499 sayılı Kanunla değişik), 30 g
 
 ## Kurulum
 
+> 🧰 **[audit-skills](https://github.com/zeusgromx/audit-skills)** setinin parçasıdır: güvenlik, performans, erişilebilirlik ve KVKK denetimleri tek pazar yerinde: `/plugin marketplace add zeusgromx/audit-skills`
+
 ### Claude Code
 
 ```
